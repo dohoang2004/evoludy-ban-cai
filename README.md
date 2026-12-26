@@ -1,6 +1,6 @@
 # Evoludy
 
-App tự học tiếng Trung cho người Việt, chạy trên Windows. Bản 0.2.0.
+App tự học tiếng Trung cho người Việt, chạy trên Windows. Bản 0.2.1.
 
 **Cài:** bấm **Code**, chọn **Download ZIP**, giải nén ra một thư mục rồi mở `Evoludy.exe`. Windows có thể cảnh báo vì app chưa có chữ ký số.
 
@@ -8,10 +8,7 @@ App tự học tiếng Trung cho người Việt, chạy trên Windows. Bản 0.
 
 Kho này chỉ chứa bản cài. Thư viện đi kèm giữ giấy phép riêng trong `app/vendor`.
 
-## Có gì mới ở 0.2.0
+## Có gì mới ở 0.2.1
 
-- Đủ bốn kỹ năng nghe, nói, đọc, viết, có 16 bài sẵn
-- Bạn đang thiếu gì: chỉ ra phần cần học thêm
-- Khẩu hình mới, xem chậm từng bước
-- Đồng bộ giữa các máy qua Google Drive
-- Tự sao lưu mỗi ngày, tự báo khi có bản mới
+- Đổi nơi tải bản cập nhật
+- Máy đang dùng 0.2.0 cần chép bản này một lần, sau đó app lại tự cập nhật
